@@ -1,0 +1,7 @@
+Array
+(
+    [model_id] => 1
+    [fuel_type] => coal
+    [arima_model_path] => model/saved_models/coal_arima.pkl
+    [lstm_model_path] => model/saved_models/coal_lstm.h5
+)

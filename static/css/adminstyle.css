@@ -1,0 +1,506 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #1a1461;
+    margin-bottom: 20px;
+}
+
+/* Navbar Styles */
+.navbar {
+    /* background-color: #1a1461; */
+    background-color: #183B4E;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-brand {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar-nav {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-nav li {
+    margin-left: 20px;
+}
+
+.navbar-nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar-nav a:hover {
+    text-decoration: underline;
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #1a1461;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+/* Button Styles */
+.btn-primary {
+    background-color: #326a88;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-primary:hover {
+    background-color: #1d475d;
+}
+
+.btn-secondary {
+    background-color: #ccc;
+    color: #1a1461;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 10px;
+}
+
+.btn-secondary:hover {
+    background-color: #bbb;
+}
+
+/* Home Page Styles */
+.quick-links {
+    margin-top: 30px;
+}
+
+.quick-links h3 {
+    color: #1a1461;
+    margin-bottom: 15px;
+}
+
+.quick-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.quick-links ul li {
+    margin-bottom: 10px;
+}
+
+.quick-links ul li a {
+    display: inline-block;
+    width: 200px;
+    text-align: center;
+}
+
+/* Table Styles */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.data-table th, .data-table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.data-table th {
+    background-color: #326a88;
+    color: white;
+}
+
+.data-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.data-table tr:hover {
+    background-color: #ddd;
+}
+
+.welcome-card {
+    background-color: #e0e4ff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+.welcome-card h2 {
+    margin: 0 0 10px;
+    color: #1a1461;
+}
+.welcome-card p {
+    margin: 0;
+    font-size: 16px;
+}
+
+.summary-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.summary-card {
+    flex: 1 1 180px;
+    background-color: #f0f0ff;
+    border-left: 5px solid #326a88;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+}
+
+.summary-card:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    transform: translateY(-5px);
+}
+
+
+.summary-card h3 {
+    color: #1a1461;
+    margin-bottom: 10px;
+}
+
+.summary-card p {
+    font-size: 24px;
+    margin: 0;
+    color: #333;
+}
+
+.train-btn {
+    padding: 10px 20px;
+    background-color: #326a88;
+    border: none;
+    color: white;
+    font-size: 16px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.train-message.success {
+    color: rgb(20, 105, 20);
+    font-weight: bold;
+}
+
+.train-message.error {
+    color: rgb(100, 9, 9);
+    font-weight: bold;
+}
+
+.plot-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #1a1461;
+    margin-bottom: 20px;
+}
+
+/* Navbar Styles */
+.navbar {
+    /* background-color: #1a1461; */
+    background-color: #183B4E;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-brand {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar-nav {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-nav li {
+    margin-left: 20px;
+}
+
+.navbar-nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar-nav a:hover {
+    text-decoration: underline;
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #1a1461;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+/* Button Styles */
+.btn-primary {
+    background-color: #326a88;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-primary:hover {
+    background-color: #1d475d;
+}
+
+.btn-secondary {
+    background-color: #ccc;
+    color: #1a1461;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 10px;
+}
+
+.btn-secondary:hover {
+    background-color: #bbb;
+}
+
+/* Home Page Styles */
+.quick-links {
+    margin-top: 30px;
+}
+
+.quick-links h3 {
+    color: #1a1461;
+    margin-bottom: 15px;
+}
+
+.quick-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.quick-links ul li {
+    margin-bottom: 10px;
+}
+
+.quick-links ul li a {
+    display: inline-block;
+    width: 200px;
+    text-align: center;
+}
+
+/* Table Styles */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.data-table th, .data-table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.data-table th {
+    background-color: #326a88;
+    color: white;
+}
+
+.data-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.data-table tr:hover {
+    background-color: #ddd;
+}
+
+.welcome-card {
+    background-color: #e0e4ff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+.welcome-card h2 {
+    margin: 0 0 10px;
+    color: #1a1461;
+}
+.welcome-card p {
+    margin: 0;
+    font-size: 16px;
+}
+
+.summary-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.summary-card {
+    flex: 1 1 180px;
+    background-color: #f0f0ff;
+    border-left: 5px solid #326a88;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+}
+
+.summary-card:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    transform: translateY(-5px);
+}
+
+
+.summary-card h3 {
+    color: #1a1461;
+    margin-bottom: 10px;
+}
+
+.summary-card p {
+    font-size: 24px;
+    margin: 0;
+    color: #333;
+}
+
+.train-btn {
+    padding: 10px 20px;
+    background-color: #326a88;
+    border: none;
+    color: white;
+    font-size: 16px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.train-message.success {
+    color: rgb(20, 105, 20);
+    font-weight: bold;
+}
+
+.train-message.error {
+    color: rgb(100, 9, 9);
+    font-weight: bold;
+}
+
+.plot-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.plot-container canvas {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+
+.plot-container img {
+    max-width: 300px;
+    height: auto;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.chart-container {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 30px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+#consumptionChart {
+    width: 100%;
+    max-height: 400px;
+    margin-top: 20px;
+}
+
+

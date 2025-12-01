@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Reports</title>
+    <link rel="stylesheet" href="../static/css/adminstyle.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-brand">Energy Forecasting</div>
+        <ul class="navbar-nav">
+            <li><a href="admin-home.php">Home</a></li>
+            <!-- <li><a href="admin-predictions.html">Predictions</a></li> -->
+            <!-- <li><a href="admin-reports.html">Reports</a></li> -->
+            <li><a href="admin-manage-users.php">Manage Users</a></li>
+            <li><a href="admin-my-profile.php">My Profile</a></li>
+            <li><a href="../php/logout.php">Logout</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <h2>Reports</h2>
+        <p>This page lists predictions made by users. Admins can generate reports for each prediction.</p>
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>User</th>
+                    <th>Oil (TwH)</th>
+                    <th>Coal (TwH)</th>
+                    <th>Gas (TwH)</th>
+                    <th>Date</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>user123</td>
+                    <td>10</td>
+                    <td>20</td>
+                    <td>30</td>
+                    <td>2023-10-01</td>
+                    <td><button class="btn-primary">Generate Report</button></td>
+                </tr>
+                <!-- Add more rows dynamically -->
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="../css/userstyle.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-brand">Energy Forecasting</div>
+    </nav>
+    <div class="container">
+        <h2>Login</h2>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <button type="submit" class="btn-primary">Login</button>
+        </form>
+        <p>Don't have an account? <a href="register.html">Register here</a></p>
+    </div>
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="left-panel">
+            <p>Picture of Energy/Electric</p>
+        </div>
+        <div class="right-panel">
+            <h2>Welcome!</h2>
+            <form>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+                
+                <button type="submit">Login</button>
+            </form>
+            <p class="extra-links">No account? <a href="register.html">Register here</a></p>
+            <p class="extra-links admin">You're an <strong>Admin?</strong> <a href="../admin/admin-login.html">Click here</a></p>
+        </div>
+    </div>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="../static/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="left-panel">
+            <p>Picture of Energy/Electric</p>
+        </div>
+        <div class="right-panel">
+            <h2>Welcome!</h2>
+            
+            <!-- Display error messages if any -->
+            <?php if (isset($_GET['error'])): ?>
+                <div class="error-message">
+                    <?php 
+                        if ($_GET['error'] === 'emptyfields') {
+                            echo 'Please fill in all fields';
+                        } elseif ($_GET['error'] === 'invalidcredentials') {
+                            echo 'Invalid email or password';
+                        }
+                    ?>
+                </div>
+            <?php endif; ?>
+            
+            <form action="../php/login.php" method="POST">
+                <label for="userEmail">Email</label>
+                <input type="email" id="userEmail" name="userEmail" required>
+                
+                <label for="userPassw">Password</label>
+                <input type="password" id="userPassw" name="userPassw" required>
+                
+                <button type="submit">Login</button>
+            </form>
+            <p class="extra-links">No account? <a href="register.html">Register here</a></p>
+            <p class="extra-links admin">You're an <strong>Admin?</strong> <a href="../admin/admin-login.html">Click here</a></p>
+        </div>
+    </div>
+</body>
+</html>
+

@@ -1,0 +1,166 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="../css/userstyle.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-brand">Energy Forecasting</div>
+    </nav>
+    <div class="container">
+        <h2>Register</h2>
+        <form id="registerForm">
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <button type="submit" class="btn-primary">Register</button>
+        </form>
+        <p>Already have an account? <a href="login.html">Login here</a></p>
+    </div>
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="left-panel">
+            <p>Picture of Energy/Electric</p>
+        </div>
+        <div class="right-panel">
+            <h2>Hello New-Comer!</h2>
+            <form action="../php/register.php" method="POST">
+                <label for="userEmail">Email</label>
+                <input type="email" id="userEmail" name="userEmail" required>
+                
+                <label for="username">Username</label>
+                <input type="username" id="username" name="username" required>
+
+                <label for="userPassw">Password</label>
+                <input type="password" id="userPassw" name="userPassw" required>
+                
+                <button type="submit">Sign Up</button>
+            </form>
+
+            <?php if (isset($_GET['error'])): ?>
+                <div class="error-message">
+                    <?php 
+                        if ($_GET['error'] === 'emptyfields') {
+                            echo 'Please fill in all fields.';
+                        } elseif ($_GET['error'] === 'userexists') {
+                            echo 'Email or username already taken.';
+                        } elseif ($_GET['error'] === 'dberror') {
+                            echo 'Something went wrong. Try again!';
+                        }
+                    ?>
+                </div>
+            <?php endif; ?>
+
+            <?php if (isset($_GET['success']) && $_GET['success'] === 'registered'): ?>
+                <div class="success-message">Registration successful! <a href="login.html">Login here</a></div>
+            <?php endif; ?>
+
+            <p class="extra-links"><a href="login.html">Go Back</a></p>
+        </div>
+    </div>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="../static/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="left-panel">
+            <p>Picture of Energy/Electric</p>
+        </div>
+        <div class="right-panel">
+            <h2>Create Your Account</h2>
+            
+            <!-- Error/Success Messages -->
+            <?php if (isset($_GET['error'])): ?>
+                <div class="error-message">
+                    <?php 
+                        if ($_GET['error'] === 'emptyfields') {
+                            echo 'Please fill in all fields.';
+                        } elseif ($_GET['error'] === 'invalidemail') {
+                            echo 'Please enter a valid email address.';
+                        } elseif ($_GET['error'] === 'userexists') {
+                            echo 'Email or username already exists.';
+                        } elseif ($_GET['error'] === 'passwordweak') {
+                            echo 'Password must be at least 8 characters.';
+                        } elseif ($_GET['error'] === 'dberror') {
+                            echo 'Database error. Please try again.';
+                        }
+                    ?>
+                </div>
+            <?php endif; ?>
+            
+            <?php if (isset($_GET['success']) && $_GET['success'] === 'registered'): ?>
+                <div class="success-message">
+                    Registration successful! <a href="login.html">Login here</a>
+                </div>
+            <?php endif; ?>
+
+            <!-- Registration Form -->
+            <form action="../php/register.php" method="POST" id="registerForm">
+                <label for="userEmail">Email*</label>
+                <input type="email" id="userEmail" name="userEmail" required 
+                       placeholder="your@email.com">
+                
+                <label for="username">Username*</label>
+                <input type="text" id="username" name="username" required 
+                       placeholder="Choose a username">
+                
+                <label for="userPassw">Password*</label>
+                <input type="password" id="userPassw" name="userPassw" required 
+                       placeholder="At least 8 characters">
+                
+                <button type="submit">Create Account</button>
+            </form>
+            
+            <p class="extra-links">Already have an account? <a href="login.html">Sign in</a></p>
+        </div>
+    </div>
+
+    <!-- Client-side Validation -->
+    <script>
+        document.getElementById('registerForm').addEventListener('submit', function(e) {
+            const password = document.getElementById('userPassw').value;
+            
+            if (password.length < 8) {
+                e.preventDefault();
+                alert('Password must be at least 8 characters long!');
+                return false;
+            }
+            
+            return true;
+        });
+    </script>
+</body>
+</html>

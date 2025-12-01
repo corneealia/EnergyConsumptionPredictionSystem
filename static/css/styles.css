@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    display: flex;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    width: 100%;
+}
+
+.left-panel {
+    background-color: #221D68;
+    color: white;
+    width: 85%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 20px;
+}   
+
+.right-panel {
+    background-color: #F1EFEF;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+h2 {
+    color: #221D68;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    max-width: 300px;
+}
+
+label {
+    text-align: left;
+    margin-top: 10px;
+    font-weight: 600;
+    color: #120707;
+}
+
+input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 8px 50px; /* Shorter button */
+    background-color: #221D68;
+    color: white;
+    border: none;
+    border-radius: 7px; /* Updated corner radius */
+    cursor: pointer;
+    font-size: 16px;
+    align-self: flex-end; /* Aligns button to the right */
+}
+
+button:hover {
+    background-color: #1A1550;
+}
+
+/* p {
+    margin-top: 10px;
+    font-size: 14px;
+} */
+
+.extra-links {
+    text-align: right;
+    width: 80%;
+    max-width: 300px;
+}
+
+.admin {
+    position: relative;
+    top: 250px; /* Moves only this element down */
+}
+
+a {
+    color: #221D68;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Typing Effect Container */
+.typing-container {
+    display: inline-block;
+    position: relative;
+}
+
+/* Typing Text */
+.typing-text {
+    display: inline;
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(2rem, 5vw, 4rem); /* Responsive size */
+    font-weight: 700;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 3px; /* Increased spacing */
+    line-height: 1.2; /* Better vertical spacing */
+    margin: 0;
+}
+
+/* Blinking Cursor
+.cursor {
+    display: inline-block;
+    width: 3px;
+    height: clamp(2rem, 5vw, 4rem); 
+    background: white;
+    margin-left: 8px; 
+    animation: blink 0.8s infinite;
+    vertical-align: middle;
+} */
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+

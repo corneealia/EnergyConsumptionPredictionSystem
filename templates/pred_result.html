@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prediction Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/userstyle.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Prediction Results</h2>
+        <p><strong>ARIMA Prediction:</strong> {{ prediction['ARIMA'] }} TwH</p>
+        <p><strong>LSTM Prediction:</strong> {{ prediction['LSTM'] }} TwH</p>
+        <p><strong>Hybrid Prediction:</strong> {{ prediction['Hybrid'] }} TwH</p>
+        <a href="/" class="btn-primary">Make Another Prediction</a>
+    </div>
+</body>
+</html>
